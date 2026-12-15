@@ -4,7 +4,7 @@
 
 把声音、动作和空间里的感知，转化为可以体验的交互和硬件原型。
 
-**[打开我的个人作品集](https://lingyuequn-portfolio.pages.dev/)** · [作品仓库](https://github.com/lingyuequn/portfolio-projects)
+[作品仓库](https://github.com/lingyuequn/portfolio-projects) · **[打开我的个人作品集](https://lingyuequn-portfolio.pages.dev/)**
 
 ## 关于我
 
